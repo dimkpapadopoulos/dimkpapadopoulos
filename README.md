@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Dimitris.
-- 👀 I’m interested in web applications, cybersecurity and machine learning.
-- 🌱 I’m currently studying Biomedical Informatics. Experimenting with Rust, Golang and Python.
+- 👀 I’m interested in web and medical applications of machine learning and AI agents.
+- 🌱 I’m currently studying Biomedical Informatics. Experimenting with Rust and Python.
 - 💞️ I’m looking to collaborate on any project that involves the above.
 - 📫 How to reach me: Email: dimkpapadopoulos@gmail.com, Discord: papjim#5534
 
